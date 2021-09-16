@@ -15,3 +15,32 @@ It is our hope that this committee will play a couple of roles:
 This would apply to all of our resources: CPUs and GPUs nodes at Flatiron and SDSC, as well as home and ceph storage at both locations.
 
 To help the committee, we can provide reports of compute and storage usage. We can also configure FIDO to allow members of the committee access to usage data for CCM staff.
+
+=======================================================================================
+
+These were developed for internal SCC use, so you can expect some rough edges, but they can provide you with a fairly detailed picture of compute and storage use.
+
+1) Compute (CPU or GPU) on a month by month basis:
+# Command options:
+~carriero/bin/computeUsage -h
+# Complete rusty CPU usage across all centers for the last year
+~carriero/bin/computeUsage rusty
+# CCB popeye GPU usage
+~carriero/bin/computeUsage -c ccb -r gpu popeye
+
+This runs a series of SLURM commands and collates the output. It writes a CSV table to standard output and progress information to standard error.
+
+Note that if you want data for popeye, you must be running in a shell set up to allow password-less access to popeye. 
+For one way to do that, please see the .ssh/config section of:
+
+https://docs.simonsfoundation.org/index.php/RemoteConnect
+
+2) Storage (home or ceph at FI or SDSC) on a daily or weekly basis:
+# Command options:
+~carriero/bin/storageUsage -h
+# Daily ceph usage across all centers for the last two weeks
+~carriero/bin/storageUsage ceph
+# CCA users with a change (increase or decrease) of greater than 1 GB in their SDSC home file system, ordered by the size of the change.
+~carriero/bin/storageUsage -c cca -t 1e9 sdhome -o delta
+
+Feedback would be very welcome.
