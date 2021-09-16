@@ -1,5 +1,21 @@
+Maintain a spreadsheet of usage: https://docs.google.com/spreadsheets/d/1Qa7Ub2wKZ6lizkjY9WCXdcvC5Q2clo-Q_FM0xSU5kPE/edit#gid=0
+
+This has multiple "sheets". The top row in each sheet is the command to run to generate the data for that sheet.
+rusty-compute, popeye-compute, rusty-storage, popeye-storage
+
+Google form / survey to all members of CCM:
+* Name
+* Please review your usage for the past year (link to the spreadsheet) - draw attention to multiple sheets
+* What are your plans for the coming year? [about the same usage, increased usage, decreased usage]
+* Conditional on answering increased usage: Either give a percent increase or estimate the number of compute hours
+* Same for popeye / same for storage
+* What are the obstacles preventing you from utilizing the resources for your projects?
+* If there are periods of time where you anticipate using the resources more heavily please reach out to Jeremy and Dhairia.
+* If you experience any issues or would like to request training on using the resources, please reach out to Jeremy and Dhairia.
+
 From Nick:
 
+```
 It is our hope that this committee will play a couple of roles:
 
 * Periodically (at least yearly, but ideally a bit more frequently) survey current use and collect estimates for future computing and storage needs (projecting out for a couple of years, when it seems reasonable to do so)
@@ -44,3 +60,4 @@ https://docs.simonsfoundation.org/index.php/RemoteConnect
 ~carriero/bin/storageUsage -c cca -t 1e9 sdhome -o delta
 
 Feedback would be very welcome.
+```
