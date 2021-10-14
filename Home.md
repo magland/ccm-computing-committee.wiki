@@ -4,14 +4,7 @@ This has multiple "sheets". The top row in each sheet is the command to run to g
 rusty-compute, popeye-compute, rusty-storage, popeye-storage
 
 Google form / survey to all members of CCM:
-* Name
-* Please review your usage for the past year (link to the spreadsheet) - draw attention to multiple sheets
-* What are your plans for the coming year? [about the same usage, increased usage, decreased usage]
-* Conditional on answering increased usage: Either give a percent increase or estimate the number of compute hours
-* Same for popeye / same for storage
-* What are the obstacles preventing you from utilizing the resources for your projects?
-* If there are periods of time where you anticipate using the resources more heavily please reach out to Jeremy and Dhairia.
-* If you experience any issues or would like to request training on using the resources, please reach out to Jeremy and Dhairia.
+https://docs.google.com/forms/d/1PFzHeIBwMAnMX3GtUIJ8bTk117aGs0B6FThUzO95Ks8/edit?ts=614e406a
 
 From Nick:
 
